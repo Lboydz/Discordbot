@@ -1,0 +1,11 @@
+{
+  "guildId": "",
+  "allowedUserIds": [],
+  "allowedRoleIds": [],
+  "autoresponder": {
+    "enabled": true,
+    "file": "autoresponders.json",
+    "cooldownSeconds": 5,
+    "reply": true
+  }
+}

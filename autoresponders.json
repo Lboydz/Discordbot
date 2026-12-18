@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "trigger": "hi",
+      "response": "chào bạn",
+      "match": "exact",
+      "ignoreCase": true
+    },
+    {
+      "trigger": "hello",
+      "response": [
+        "chào bạn",
+        "xin chào"
+      ],
+      "match": "contains",
+      "ignoreCase": true
+    }
+  ]
+}

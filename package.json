@@ -1,0 +1,19 @@
+{
+  "name": "discord-autoresponder-bot",
+  "version": "1.0.0",
+  "description": "Standalone simple Discord autoresponder bot (discord.js v14)",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node scripts/deploy-commands.js",
+    "check": "node scripts/check-syntax.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.24.2",
+    "dotenv": "^17.2.3"
+  }
+}
