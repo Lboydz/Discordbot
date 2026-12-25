@@ -108,8 +108,11 @@ client.on("messageCreate", async (message) => {
   if (config.guildId && message.guild.id !== config.guildId) {
     return;
   }
-    // Chỉ trả lời những ID có trong allowedUserIds
-  if (!config.allowedUserIds.includes(message.author.id)) {
+  // Cho phép nếu đúng ID người dùng HOẶC có role được phép
+  const allowedUser = config.allowedUserIds.includes(message.author.id);
+  const allowedRole = config.allowedRoleIds.some((roleId) => message.member?.roles.cache.has(roleId));
+
+  if (!allowedUser && !allowedRole) {
     return;
   }
 
