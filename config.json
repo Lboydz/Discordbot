@@ -1,6 +1,6 @@
 {
   "guildId": "1486939269405872218",
-  "allowedUserIds": [],
+  "allowedUserIds": ["359731248584720385"],
   "allowedRoleIds": [],
   "autoresponder": {
     "enabled": true,
