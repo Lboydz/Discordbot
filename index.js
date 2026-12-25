@@ -108,6 +108,10 @@ client.on("messageCreate", async (message) => {
   if (config.guildId && message.guild.id !== config.guildId) {
     return;
   }
+    // Chỉ trả lời những ID có trong allowedUserIds
+  if (!config.allowedUserIds.includes(message.author.id)) {
+    return;
+  }
 
   try {
     await client.autoresponder.handleMessage(message);
