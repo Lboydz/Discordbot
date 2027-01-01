@@ -32,6 +32,12 @@
       "ignoreCase": true
     },
     {
+      "trigger": "kasumi",
+      "response": "```loadstring(game:HttpGet(\"https://raw.githubusercontent.com/RenjiYuusei/javhdz/refs/heads/main/heovl.lua\"))()```",
+      "match": "exact",
+      "ignoreCase": true
+    },
+    {
       "trigger": "?banggia",
       "response": "Bảng giá nè <3",
       "image": "assets/autoresponder/1798114591997-26749e50-06b0-4c0e-92fb-806178727acb.gif",
